@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Hidden Camera Detector</title>
+<meta name="description" content="Privacy policy of the Hidden Camera Detector app: what is stored on your phone, ad and payment services, permissions and your rights.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://hiddencameracheckapp.github.io/en/privacy-policy/">
+<link rel="alternate" hreflang="tr" href="https://hiddencameracheckapp.github.io/gizlilik-politikasi/">
+<link rel="alternate" hreflang="en" href="https://hiddencameracheckapp.github.io/en/privacy-policy/">
+<link rel="icon" type="image/png" href="/assets/icon-64.png">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/en/"><img src="/assets/icon-64.png" alt="" width="36" height="36">Hidden Camera Check</a>
+    <nav class="site-nav" aria-label="Main menu">
+      <a href="/en/">Home</a>
+      <a href="/en/privacy-policy/" aria-current="page">Privacy</a>
+      <a href="/en/support/">Support</a>
+      <a class="lang" href="/gizlilik-politikasi/" hreflang="tr" lang="tr">Türkçe</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content" class="wrap">
+<article class="doc">
+<h1>Privacy Policy — Hidden Camera Detector</h1>
+
+<!-- DRAFT NOTICE: remove this box once the placeholders are filled in and legal review is done. -->
+<div class="note" role="note">
+  <p><strong>DRAFT:</strong> No legal review has been done (KVKK, GDPR/UK GDPR). Highlighted fields must be filled in by the developer before publication. This text describes the behaviour of Android version 1.0.0 as verified from the source code (re-checked on 2026-12-05). It is not final and has not been approved.</p>
+  <p>Pre-release note (remove on publication): In this version, ads are Google test ads only and the Premium subscription is not yet defined in the store.</p>
+</div>
+
+<p class="meta">
+  Effective date: <span class="missing">[DATE]</span><br>
+  Developer (name on Google Play): Hidden Camera Check<br>
+  Controller: <span class="missing">[FULL NAME OF THE ACCOUNT HOLDER — PERSONAL DEVELOPER ACCOUNT]</span>, <span class="missing">[ADDRESS]</span><br>
+  Contact: <a href="mailto:kadriye05123@gmail.com">kadriye05123@gmail.com</a><br>
+  <span class="missing">[EU/UK REPRESENTATIVE — TO BE DETERMINED BY LEGAL REVIEW IF REQUIRED]</span>
+</p>
+
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#summary">Summary</a></li>
+    <li><a href="#scan">How the Wi-Fi scan works</a></li>
+    <li><a href="#discovery">Note on network discovery</a></li>
+    <li><a href="#stored">Information stored on your phone</a></li>
+    <li><a href="#third-party">Third-party services</a></li>
+    <li><a href="#permissions">Permissions (Android)</a></li>
+    <li><a href="#retention">Retention and deletion</a></li>
+    <li><a href="#legal-basis">Legal basis</a></li>
+    <li><a href="#transfers">International transfers</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#rights">Your rights</a></li>
+    <li><a href="#changes">Changes</a></li>
+  </ol>
+</nav>
+
+<h2 id="summary">1. Summary</h2>
+<ul>
+  <li>The app has no server of its own. Scan results, device memory, device names you assign, scan history and camera images are never sent to any server by the app; the developer cannot access them.</li>
+  <li>To make scans easier to understand, the app stores some information about devices on your local network <strong>on your phone</strong>; records older than 180 days are deleted (see Section 4). You can delete this information at any time.</li>
+  <li>The camera is used only in the Infrared (IR) Check, when you turn it on; images are never recorded.</li>
+  <li>The app contains no analytics or crash reporting tools.</li>
+  <li>The free version may show Google AdMob ads. Google processes device and usage information under its own policies to show ads (see Section 5).</li>
+  <li>Premium subscription payments are processed by Google Play; we never see your payment details.</li>
+</ul>
+
+<h2 id="scan">2. How the Wi-Fi scan works</h2>
+<ul>
+  <li>A scan runs only when you start it, and only on the local Wi-Fi network your phone is connected to. A few connection ports are tried on addresses in your phone's range (e.g. 192.168.1.1–254), these addresses are pinged, and SSDP, ONVIF and mDNS discovery messages are sent to the local network.</li>
+  <li>Information that devices on the network publish about themselves is read: the UPnP device description (name, manufacturer, model), the device's network name (e.g. "Android_…"), the service types it advertises, and the model or device class some devices report (e.g. an Apple device's model identifier, or the "phone" class of Android Quick Share). This information is what the devices report about themselves and is not verified.</li>
+  <li>Persistent device identifiers that some devices publish (the UPnP device ID/UUID and the Google Cast device ID) are read; they are <strong>never stored or shown in raw form</strong> and are only turned into a short digest (hash) so the same device can be recognised in later scans (see Section 4).</li>
+  <li>Your phone's manufacturer and model are only shown on screen in the "This phone" line and are not sent.</li>
+  <li>The app does not read your Wi-Fi network name (SSID), access point address (BSSID) or your location. It does not use, store or send other devices' MAC addresses: on Android 9 and earlier, only the IP addresses of responding devices are taken from the phone's neighbour table, and the MAC address on the same line is discarded immediately.</li>
+  <li>No passwords are tried and no device interfaces are accessed. No internet connection is needed. On some networks that use non-standard addresses, the scan only runs if you confirm it separately; during the scan, connections are made over Wi-Fi only.</li>
+  <li>Only scan networks you own or are authorised to check.</li>
+</ul>
+
+<h2 id="discovery">3. Note on network discovery</h2>
+<p>On Android, during mDNS discovery the operating system may perform name resolution (DNS) queries related to the local address of a discovered device; these queries may go to the DNS server your phone uses (usually your router or your Private DNS provider). This is operating system behaviour, not the app's.</p>
+
+<h2 id="stored">4. Information stored on your phone</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Information</th><th>When it is created</th><th>Purpose</th><th>Retention and deletion</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Device memory:</strong> local IP address and network prefix (e.g. 192.168.1) of devices on the network, likely type (e.g. smart TV, phone), model and brand reported by the device, when it was seen, the open ports of the router address (to roughly tell networks apart) and device ID digests if any</td><td>Automatically after every completed Wi-Fi scan (also in the free version)</td><td>To show "seen at this address before" or "previously recognised" notes in later scans</td><td>On your phone only. Records older than 180 days are deleted at the next scan; at most 300 records. Deleted with Settings &gt; "Delete local scan data"</td></tr>
+    <tr><td><strong>Device ID digests:</strong> a short digest of the UPnP device ID or Google Cast device ID (e.g. "ssdp:3f2a…")</td><td>If the device publishes such an ID</td><td>To recognise the same device even if its IP address changes</td><td>The raw ID is never stored. Deleted together with device memory</td></tr>
+    <tr><td><strong>Device names you assign</strong> (up to 40 characters)</td><td>Only if you give a device a name</td><td>To show the device with your own name in later scans</td><td>On your phone only; can be edited and removed; deleted at the next scan if older than 180 days. Please do not enter other people's personal information in these names</td></tr>
+    <tr><td><strong>Scan history:</strong> date, network prefix, devices' IP addresses, open ports, attention level, likely type, discovery method</td><td>Only in Premium, when you choose "save"</td><td>Viewing and comparison</td><td>On your phone only; device names are not stored; at most 50 records; can be deleted individually or all at once</td></tr>
+    <tr><td>Language preference, whether the introduction was seen</td><td>As you use the app</td><td>For the app to work</td><td>On your phone only</td></tr>
+    <tr><td>Premium licence status (active or not, last verification time, subscription state)</td><td>When Premium is purchased or restored</td><td>To unlock Premium features</td><td>On your phone only; no payment details or purchase token are stored</td></tr>
+    <tr><td>Camera image</td><td>During the IR check</td><td>Live preview and optional bright-spot marking</td><td>Memory only; never recorded, never sent</td></tr>
+    <tr><td>Other network information seen during a scan (your phone's local IP address, network mask, gateway; names and network names reported by devices)</td><td>During a scan</td><td>Scan and results screen</td><td>Memory only; not stored permanently</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Names that devices report about themselves (e.g. "Living Room TV", "Anna's iPhone") and their network names are never stored permanently; they are only shown on that scan's results screen.</p>
+<p>You can copy a history record to the clipboard with "Export"; this only happens when you start it, and where you paste the text is up to you.</p>
+
+<h2 id="third-party">5. Third-party services</h2>
+<h3>Google AdMob (free version only)</h3>
+<p>The Google Mobile Ads SDK is used to show ads. According to Google, the SDK collects the IP address (which may be used to estimate approximate location), app interactions (e.g. app launches, ad taps), diagnostic information and device identifiers such as the Android advertising ID and app set ID, for advertising, measurement and fraud prevention. This data is sent to Google and processed by Google under its own policies; Google may use servers outside your country.</p>
+<p>Before requesting ads, the app runs Google's consent tool (UMP). In regions such as the European Economic Area, the United Kingdom and Switzerland, a consent form is shown; if consent cannot be obtained, no ads are requested and the app works without ads. Where consent choices can be changed, a Settings &gt; "Change ad consent choices" button appears. <span class="missing">[WHETHER ADS ARE PERSONALISED IN REGIONS WHERE NO CONSENT IS REQUIRED MUST BE WRITTEN ACCORDING TO THE ADMOB ACCOUNT SETTINGS.]</span> You can reset or delete your Android advertising ID in your phone's settings.</p>
+<p>The app does not add scan results, device memory, names you assign, history records, camera images or targeting information to ad requests. Ads are shown only as banners at the bottom of the home screen and the Wi-Fi results screen; no full-screen (interstitial), rewarded or app-open ads are used. Ads are not shown during scans or the IR check. Premium has no ads.</p>
+<p>iOS (not yet released): The app does not request App Tracking Transparency (ATT) permission; without it, iOS does not share the advertising identifier (IDFA) with apps.</p>
+<p>Google's privacy policy: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a> · How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a></p>
+
+<h3>Google Play Billing</h3>
+<p>Premium is a monthly auto-renewing subscription; payment is processed by Google Play and is subject to Google Play's privacy policy. The app never sees your payment details. Google Play only tells the app the subscription product, the purchase state and the proof of purchase; the app verifies these on your phone only and does not send them to any server. Only whether the subscription is active and the last verification time are stored on the phone. The subscription is managed and cancelled in Google Play.</p>
+
+<h2 id="permissions">6. Permissions (Android)</h2>
+<div class="table-wrap small-table">
+<table>
+  <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Internet</td><td>Local network scan and ads</td></tr>
+    <tr><td>Access network state</td><td>To read the Wi-Fi connection and local network information</td></tr>
+    <tr><td>Wi-Fi multicast state</td><td>To receive mDNS and SSDP discovery replies during the scan</td></tr>
+    <tr><td>Camera</td><td>IR check only; asked on first use</td></tr>
+    <tr><td>Billing</td><td>Premium subscription (Google Play)</td></tr>
+    <tr><td>Advertising ID and related permissions</td><td>Added by the ads SDK</td></tr>
+  </tbody>
+</table>
+</div>
+<p>The app does not ask for location, contacts, photos/media, storage or microphone permissions.</p>
+
+<h2 id="retention">7. Retention and deletion</h2>
+<ul>
+  <li>Settings &gt; "Delete local scan data" deletes: scan history, device memory and device names you assigned. It also resets app preferences: the language returns to your phone's language and the "introduction seen" flag is deleted.</li>
+  <li>The Premium licence cache (licence status) is not deleted by this button; it is needed to keep Premium on this phone and is re-verified with the store. Ad consent choices are not deleted by this button either; they are stored by Google's consent tool and, where required, can be changed with Settings &gt; "Change ad consent choices".</li>
+  <li>Uninstalling the app deletes all data the app stores on your phone.</li>
+  <li>Android cloud backup is turned off; on some Android 12+ devices, data may be moved to a new phone during direct device-to-device transfer.</li>
+  <li>Your purchases remain in your store account. For advertising data collected by Google, use the tools Google provides.</li>
+  <li>Support emails: Emails relating to support requests are normally kept for no longer than 12 months after the request is resolved; messages that are no longer needed may be deleted earlier. Where there is a legal obligation or an ongoing dispute, only the necessary records may be kept longer, on an appropriate legal basis. These periods are applied by regularly checking the mailbox by hand.</li>
+</ul>
+
+<h2 id="legal-basis">8. Legal basis</h2>
+<p><span class="missing">[TO BE DETERMINED BY LEGAL REVIEW. Draft suggestion: providing the Premium subscription — performance of a contract; showing ads and the related processing of device data — consent (UMP) where required, otherwise legitimate interest or the relevant legal ground under KVKK; data that stays on your phone only — the app working at your request.]</span></p>
+
+<h2 id="transfers">9. International transfers</h2>
+<p>The app itself does not transfer your data abroad. When ad (Google AdMob) and payment (Google Play) services are used, the related data is collected by Google and may be processed on servers outside Türkiye or the European Economic Area. <span class="missing">[THE TRANSFER MECHANISM (e.g. Google's standard contractual clauses, KVKK Art. 9) MUST BE WRITTEN AFTER LEGAL REVIEW.]</span></p>
+
+<h2 id="children">10. Children</h2>
+<p>The app is not directed at children. <span class="missing">[AGE LIMIT AND REGIONAL RULES TO BE CONFIRMED BY LEGAL REVIEW]</span></p>
+
+<h2 id="rights">11. Your rights</h2>
+<p>Under KVKK (in particular Art. 11) and GDPR you have rights to information, access, rectification, erasure, objection and to lodge a complaint. The app does not keep information about you on a server; you can view and delete the data on your phone from within the app. To exercise your rights, contact <a href="mailto:kadriye05123@gmail.com">kadriye05123@gmail.com</a>. If you email us, your contact details and message are used only to respond to your request; the retention period is described in section 7. You can ask for your emails to be deleted; your request will be assessed under applicable law. You can lodge a complaint with the Turkish Personal Data Protection Authority or the data protection authority of your country. For advertising and payment data processed by Google, you can contact Google.</p>
+
+<h2 id="changes">12. Changes</h2>
+<p>This policy is updated as the app changes; the current version is published on this page and the effective date is updated.</p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Hidden Camera Check</span>
+    <nav aria-label="Footer menu">
+      <a href="/en/">Home</a>
+      <a href="/en/support/">Support</a>
+      <a href="/en/terms/">Terms of use</a>
+      <a href="/gizlilik-politikasi/" hreflang="tr" lang="tr">Türkçe</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
